@@ -1,0 +1,75 @@
+/* 🌸 Card dan tabel - tema merah lembut */
+.card {
+  border: none;
+  border-radius: 14px;
+  background-color: #fff5f5;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+/* Header card merah pastel */
+.custom-header {
+  background-color: #e57373;
+  border-bottom: 3px solid #d32f2f;
+  font-weight: 600;
+}
+
+/* Header tabel */
+.table-header {
+  background-color: #f8c9c9;
+  font-weight: 600;
+  color: #000;
+}
+
+/* Tabel hover */
+.table-hover tbody tr:hover {
+  background-color: #fff0f0;
+}
+
+/* Tombol */
+.btn-outline-danger {
+  border-color: #e57373;
+  color: #d32f2f;
+}
+
+.btn-outline-danger:hover {
+  background-color: #e57373;
+  color: #fff;
+}
+
+.btn-danger {
+  background-color: #d32f2f;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #b71c1c;
+}
+
+/* Background umum */
+body {
+  background-color: #fff0f0;
+}
+
+/* Badge stok */
+.badge {
+  font-size: 0.9rem;
+  padding: 6px 10px;
+}
+
+/* Tombol Save merah senada dengan tema */
+.custom-save-btn {
+  background-color: #d32f2f;
+  border: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s ease;
+  padding: 6px 16px;
+  border-radius: 8px;
+}
+
+.custom-save-btn:hover {
+  background-color: #b71c1c;
+  color: #fff;
+}

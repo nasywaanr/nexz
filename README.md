@@ -1,0 +1,1 @@
+ jalankan `php -S localhost:8000`, lalu buka browser.
